@@ -37,9 +37,7 @@ public class GreetingService {
    * @return true if the letter is in the first half of the alphabet, false otherwise
    */
   private boolean isFirstHalfOfAlphabet(String name) {
-    char firstLetter = Character.toLowerCase(name.charAt(0));
-
-    char lowerCaseLetter = Character.toLowerCase(firstLetter);
+    char lowerCaseLetter = Character.toLowerCase(name.charAt(0));
 
     return lowerCaseLetter >= 'a' && lowerCaseLetter <= 'm';
   }
